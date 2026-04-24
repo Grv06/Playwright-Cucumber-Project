@@ -1,0 +1,7 @@
+node_modules/
+.env
+reports/
+screenshots/
+test-results/
+allure-results/
+playwright-report/
